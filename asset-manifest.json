@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/faris-ridho-portfolio.github.io/static/css/main.728ba1a8.css",
-    "main.js": "/faris-ridho-portfolio.github.io/static/js/main.03fe5b89.js",
+    "main.js": "/faris-ridho-portfolio.github.io/static/js/main.9c60c0cb.js",
     "static/media/purwadhika_final_project.png": "/faris-ridho-portfolio.github.io/static/media/purwadhika_final_project.4c3538a209fc18fa35f9.png",
     "static/media/purwadhika_capstone3.png": "/faris-ridho-portfolio.github.io/static/media/purwadhika_capstone3.da59f55c9c3a236f5b92.png",
     "static/media/purwadhika_capstone2.png": "/faris-ridho-portfolio.github.io/static/media/purwadhika_capstone2.71a3c0d9c49705191f42.png",
@@ -11,6 +11,6 @@
   },
   "entrypoints": [
     "static/css/main.728ba1a8.css",
-    "static/js/main.03fe5b89.js"
+    "static/js/main.9c60c0cb.js"
   ]
 }
